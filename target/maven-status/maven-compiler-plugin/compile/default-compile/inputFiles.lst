@@ -1,0 +1,6 @@
+D:\Development_Personal\rabbitmq-starter-template\src\main\java\com\hero\rabbitmq\SpringBootRabbitMqApplication.java
+D:\Development_Personal\rabbitmq-starter-template\src\main\java\com\hero\rabbitmq\domain\MessagePayLoad.java
+D:\Development_Personal\rabbitmq-starter-template\src\main\java\com\hero\rabbitmq\config\RabbitConfig.java
+D:\Development_Personal\rabbitmq-starter-template\src\main\java\com\hero\rabbitmq\controller\MessageController.java
+D:\Development_Personal\rabbitmq-starter-template\src\main\java\com\hero\rabbitmq\consumer\Consumer.java
+D:\Development_Personal\rabbitmq-starter-template\src\main\java\com\hero\rabbitmq\producer\MessageProducer.java
